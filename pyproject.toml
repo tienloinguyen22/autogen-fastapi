@@ -5,9 +5,11 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "aiohttp>=3.12.15",
     "autogen-agentchat>=0.7.4",
     "autogen-ext[azure]>=0.7.4",
     "fastapi>=0.116.1",
     "pyyaml>=6.0.2",
+    "redis[hiredis]>=6.4.0",
     "uvicorn[standard]>=0.35.0",
 ]
